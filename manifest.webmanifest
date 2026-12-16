@@ -1,0 +1,14 @@
+{
+  "name": "Your Name in Mold",
+  "short_name": "Mold Name",
+  "description": "Spell names and words with real mold and fungal photographs.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080b0e",
+  "theme_color": "#080b0e",
+  "icons": [
+    {"src": "./icons/mold-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "./icons/mold-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}
